@@ -1,8 +1,4 @@
 {
-    "Full-Stack Web Developer": [
-        "Desarrollador web full-stack",
-        "Desenvolvedor web full-stack"
-    ],
     "Language": [
         "Idioma",
         "Linguagem"
@@ -18,10 +14,6 @@
     "Summary": [
         "Resumen",
         "Resumo"
-    ],
-    "Full-stack developer with experience in JavaScript, CSS, HTML, and PHP. Strong focus on innovation and the development of new technologies.": [
-        "Desarrollador full-stack con experiencia en JavaScript, CSS, HTML, y PHP. Fuerte enfoque en la innovación y el desarrollo de nuevas tecnologías.",
-        "Desenvolvedor full-stack com experiência em JavaScript, CSS, HTML e PHP. Foco em inovação e desenvolvimento de novas tecnologias."
     ],
     "Work Experience": [
         "Experiencia laboral",
@@ -179,52 +171,51 @@
         "Nativo",
         "Nativo"
     ],
-
     "Jan": [
         "Ene",
         "Jan"
     ],
-     "Feb": [
+    "Feb": [
         "Feb",
         "Fev"
     ],
-     "Mar": [
+    "Mar": [
         "Mar",
         "Mar"
     ],
-     "Apr": [
+    "Apr": [
         "Abr",
         "Abr"
     ],
-     "May": [
+    "May": [
         "May",
         "Mai"
     ],
-     "Jun": [
+    "Jun": [
         "Jun",
         "Jun"
     ],
-     "Jul": [
+    "Jul": [
         "Jul",
         "Jul"
     ],
-     "Aug": [
+    "Aug": [
         "Ago",
         "Ago"
     ],
-     "Sep": [
+    "Sep": [
         "Sep",
         "Set"
     ],
-     "Oct": [
+    "Oct": [
         "Oct",
         "Out"
     ],
-     "Nov": [
+    "Nov": [
         "Nov",
         "Nov"
     ],
-     "Dec": [
+    "Dec": [
         "Dic",
         "Dez"
     ],
@@ -233,12 +224,115 @@
         "Presente"
     ],
     "Outbound Calling Specialist": [
-        "Especialista en Llamadas Salientes",
-        "Especialista em Chamadas de Saída"
+        "Especialista en llamadas salientes",
+        "Especialista em chamadas de saída"
     ],
-    "Dialing and pre-sales speach for auto insurance and home insurance": [
-        "Realización de llamadas y presentación de discursos de preventa para seguros de automóvil y de hogar",
-        "Realização de chamadas e apresentação de discursos de pré-venda para seguros de automóveis e residências"
+    "Data & Client Operations Specialist": [
+        "Especialista en operaciones de datos y clientes",
+        "Especialista em operações de dados e clientes"
+    ],
+    "São Paulo, Brazil": [
+        "São Paulo, Brasil",
+        "São Paulo, Brasil"
+    ],
+    "I work at the intersection of data, client operations and product. My background spans logistics and project coordination, web development studies, and outbound sales for a US insurance lead-generation company. That mix helps me understand both the operational detail and the client conversation behind the numbers.": [
+        "Trabajo en la intersección de los datos, las operaciones con clientes y el producto. Mi trayectoria incluye logística y coordinación de proyectos, estudios de desarrollo web y ventas salientes para una empresa estadounidense de generación de leads de seguros. Esa combinación me ayuda a entender tanto el detalle operativo como la conversación con el cliente detrás de los números.",
+        "Trabalho na interseção entre dados, operações com clientes e produto. Minha trajetória inclui logística e coordenação de projetos, estudos de desenvolvimento web e vendas de saída para uma empresa norte-americana de geração de leads de seguros. Essa combinação me ajuda a entender tanto o detalhe operacional quanto a conversa com o cliente por trás dos números."
+    ],
+    "At LeadStats, an agency operating system for insurance agencies, I support clients through product demos, onboarding, reporting and automation, and ongoing customer success. I also turn client needs and platform gaps into structured product tickets. Outside work, I build small web projects and interactive experiments, and I am currently learning Unity to develop video games. I work in Spanish, Portuguese and English between Argentina and Brazil.": [
+        "En LeadStats, un sistema operativo para agencias de seguros, acompaño a los clientes con demostraciones de producto, incorporación, informes y automatización, y éxito del cliente. También convierto necesidades de los clientes y brechas de la plataforma en tickets de producto estructurados. Fuera del trabajo, creo pequeños proyectos web y experimentos interactivos, y actualmente estoy aprendiendo Unity para desarrollar videojuegos. Trabajo en español, portugués e inglés entre Argentina y Brasil.",
+        "Na LeadStats, um sistema operacional para agências de seguros, apoio os clientes com demonstrações de produto, integração, relatórios e automação, e sucesso do cliente. Também transformo necessidades dos clientes e lacunas da plataforma em tickets de produto estruturados. Fora do trabalho, crio pequenos projetos web e experimentos interativos e atualmente estou aprendendo Unity para desenvolver videogames. Trabalho em espanhol, português e inglês entre Argentina e Brasil."
+    ],
+    "Remote": [
+        "Remoto",
+        "Remoto"
+    ],
+    "Conduct live product demonstrations for prospective clients, presenting platform features and business value tailored to each prospect's needs.": [
+        "Realizo demostraciones en vivo para clientes potenciales, presentando las funcionalidades de la plataforma y su valor de negocio según las necesidades de cada prospecto.",
+        "Realizo demonstrações ao vivo para clientes potenciais, apresentando as funcionalidades da plataforma e seu valor de negócio de acordo com as necessidades de cada prospect."
+    ],
+    "Lead onboarding and account-setup calls for new clients, configuring accounts and training users to reach first value.": [
+        "Lidero llamadas de incorporación y configuración de cuentas para clientes nuevos, configurando cuentas y capacitando usuarios para que obtengan valor rápidamente.",
+        "Lidero chamadas de integração e configuração de contas para novos clientes, configurando contas e capacitando usuários para que obtenham valor rapidamente."
+    ],
+    "Build and manage data tables and reports; work with CSV exports and monitor data availability and consistency.": [
+        "Creo y gestiono tablas e informes de datos; trabajo con exportaciones CSV y monitoreo la disponibilidad y consistencia de los datos.",
+        "Crio e gerencio tabelas e relatórios de dados; trabalho com exportações CSV e monitoro a disponibilidade e a consistência dos dados."
+    ],
+    "Manage scheduled reports and identify opportunities to improve reporting workflows through automation.": [
+        "Gestiono informes programados e identifico oportunidades para mejorar los flujos de informes mediante automatización.",
+        "Gerencio relatórios programados e identifico oportunidades para melhorar os fluxos de relatórios por meio de automação."
+    ],
+    "Support customer success by explaining platform functionality, data insights and performance metrics so clients can maximize value.": [
+        "Acompaño a los clientes explicando funcionalidades de la plataforma, información de los datos y métricas de rendimiento para que maximicen el valor obtenido.",
+        "Apoio os clientes explicando funcionalidades da plataforma, informações dos dados e métricas de desempenho para que maximizem o valor obtido."
+    ],
+    "Identify product improvements, document feature requests and create structured development tickets for the engineering team.": [
+        "Identifico mejoras de producto, documento solicitudes de funcionalidades y creo tickets de desarrollo estructurados para el equipo de ingeniería.",
+        "Identifico melhorias de produto, documento solicitações de funcionalidades e crio tickets de desenvolvimento estruturados para a equipe de engenharia."
+    ],
+    "Analyze insurance lead-generation performance using metrics such as Written Premium, CPL and CPS across campaigns and vendors.": [
+        "Analizo el rendimiento de la generación de leads de seguros con métricas como prima emitida, CPL y CPS por campaña y proveedor.",
+        "Analiso o desempenho da geração de leads de seguros com métricas como prêmio emitido, CPL e CPS por campanha e fornecedor."
+    ],
+    "Pennsylvania, USA": [
+        "Pensilvania, EE. UU.",
+        "Pensilvânia, EUA"
+    ],
+    "Dialing and pre-sales speech for auto insurance and home insurance.": [
+        "Llamadas y presentación de preventa para seguros de automóvil y de hogar.",
+        "Chamadas e apresentação de pré-venda para seguros de automóvel e residencial."
+    ],
+    "Made high-volume outbound calls using the Ricochet dialer.": [
+        "Realicé llamadas salientes de alto volumen con el marcador Ricochet.",
+        "Realizei chamadas de saída de alto volume com o discador Ricochet."
+    ],
+    "Qualified prospects and transferred interested leads to the sales team.": [
+        "Califiqué prospectos y transferí leads interesados al equipo de ventas.",
+        "Qualifiquei prospects e transferi leads interessados para a equipe de vendas."
+    ],
+    "Worked against hourly call-activity targets and updated lead statuses after each interaction.": [
+        "Trabajé con objetivos horarios de actividad de llamadas y actualicé el estado de los leads después de cada interacción.",
+        "Trabalhei com metas horárias de atividade de chamadas e atualizei o status dos leads após cada interação."
+    ],
+    "Handled objections and maintained a professional, customer-focused approach during calls.": [
+        "Manejé objeciones y mantuve un trato profesional y centrado en el cliente durante las llamadas.",
+        "Lidei com objeções e mantive um atendimento profissional e centrado no cliente durante as chamadas."
+    ],
+    "Data Analysis": [
+        "Análisis de datos",
+        "Análise de dados"
+    ],
+    "Customer Success": [
+        "Éxito del cliente",
+        "Sucesso do cliente"
+    ],
+    "Client Onboarding": [
+        "Incorporación de clientes",
+        "Integração de clientes"
+    ],
+    "Product Demonstrations": [
+        "Demostraciones de producto",
+        "Demonstrações de produto"
+    ],
+    "Business Operations": [
+        "Operaciones de negocio",
+        "Operações de negócio"
+    ],
+    "Process Improvement": [
+        "Mejora de procesos",
+        "Melhoria de processos"
+    ],
+    "Requirements Gathering": [
+        "Relevamiento de requerimientos",
+        "Levantamento de requisitos"
+    ],
+    "Business Intelligence": [
+        "Inteligencia de negocio",
+        "Inteligência de negócio"
+    ],
+    "CSV Data Management": [
+        "Gestión de datos CSV",
+        "Gestão de dados CSV"
     ]
-
 }
