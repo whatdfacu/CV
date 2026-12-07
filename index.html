@@ -4,7 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Facundo Conde CV</title>
+  <title>Facundo Conde | Data &amp; Client Operations Specialist</title>
+  <meta name="description" content="Facundo Conde is a Data &amp; Client Operations Specialist focused on SaaS customer success, onboarding, product demos and insurance lead analytics. Spanish, Portuguese and English.">
+  <link rel="canonical" href="https://facundoconde-cv.netlify.app/">
+  <meta name="theme-color" content="#333c87">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Facundo Conde | Data &amp; Client Operations Specialist">
+  <meta property="og:description" content="SaaS customer success, onboarding, product demos and insurance lead analytics. Spanish, Portuguese and English.">
+  <meta property="og:url" content="https://facundoconde-cv.netlify.app/">
+  <meta property="og:image" content="https://facundoconde-cv.netlify.app/images/me.png">
+  <meta property="og:image:alt" content="Portrait of Facundo Conde">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Facundo Conde | Data &amp; Client Operations Specialist">
+  <meta name="twitter:description" content="SaaS customer success, onboarding, product demos and insurance lead analytics. Spanish, Portuguese and English.">
+  <meta name="twitter:image" content="https://facundoconde-cv.netlify.app/images/me.png">
   <link rel="stylesheet" href="style.css" />
   <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
@@ -15,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Noto+Sans:wght@300&display=swap"
     rel="stylesheet">
 
-</html>
+</head>
 
 <body>
   <div class="grid-container">
@@ -24,6 +37,12 @@
         <h1>Facundo Nicolas Conde</h1>
         <h2>Data &amp; Client Operations Specialist</h2>
         <h3>São Paulo, Brazil</h3>
+        <nav class="action-buttons" aria-label="CV actions">
+          <button type="button" class="action-button" id="printCvButton">Print / Save PDF</button>
+          <a class="action-button" href="https://www.linkedin.com/in/facundo-conde/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="action-button" href="https://github.com/whatdfacu" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="action-button" href="mailto:facundo.conde92@gmail.com">Contact</a>
+        </nav>
       </div>
     </section>
     <section class="extra grid-item">
@@ -161,15 +180,8 @@
     <section class="skills grid-item">
       <div>
         <h3>Skills</h3>
-        <ul>
-          <li>JavaScript programming</li>
-          <li>CSS proficiency</li>
-          <li>HTML experience</li>
-          <li>PHP development</li>
-          <li>Python programming</li>
-          <li>3D Design and simulations in Solid Works</li>
-          <li>3D Printing (5 years of experience)</li>
-          <li>G-Code and Slicer's Software</li>
+        <h4 class="skill-group-title">Data, Clients &amp; Product</h4>
+        <ul class="skill-list">
           <li>Data Analysis</li>
           <li>Customer Success</li>
           <li>Client Onboarding</li>
@@ -179,6 +191,20 @@
           <li>Requirements Gathering</li>
           <li>Business Intelligence</li>
           <li>CSV Data Management</li>
+        </ul>
+        <h4 class="skill-group-title">Web Development</h4>
+        <ul class="skill-list">
+          <li>JavaScript programming</li>
+          <li>CSS proficiency</li>
+          <li>HTML experience</li>
+          <li>PHP development</li>
+          <li>Python programming</li>
+        </ul>
+        <h4 class="skill-group-title">CAD &amp; 3D</h4>
+        <ul class="skill-list">
+          <li>3D Design and simulations in Solid Works</li>
+          <li>3D Printing (5 years of experience)</li>
+          <li>G-Code and Slicer's Software</li>
         </ul>
       </div>
       <div class="languages">
@@ -201,6 +227,8 @@
           <li>+55 11 963219998</li>
           <h4>E-mail</h4>
           <li>facundo.conde92@gmail.com</li>
+          <li class="print-only"><a href="https://www.linkedin.com/in/facundo-conde/">linkedin.com/in/facundo-conde</a></li>
+          <li class="print-only"><a href="https://github.com/whatdfacu">github.com/whatdfacu</a></li>
         </ul>
       </div>
     </section>
@@ -224,7 +252,8 @@
     <footer class="footer grid-item">
       <p>Copyright &copy; 2023 Facundo Conde</p>
     </footer>
+  </div>
+  <script src="./script/script.js"></script>
 </body>
-<script src="./script/script.js"></script>
 
 </html>

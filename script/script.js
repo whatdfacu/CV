@@ -129,3 +129,11 @@ englishButton.onclick = function () {
     }
   });
 })();
+
+// Print / save-as-PDF action.
+(function () {
+  const printButton = document.getElementById("printCvButton");
+  if (printButton) {
+    printButton.addEventListener("click", () => window.print());
+  }
+})();

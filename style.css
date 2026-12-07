@@ -54,6 +54,54 @@ p {
   overflow-wrap: break-word;
 }
 
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.action-button {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  padding: 0.55rem 0.8rem;
+  text-decoration: none;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.action-button:hover,
+.action-button:focus-visible {
+  background: #ffffff;
+  color: #333c87;
+}
+
+.action-button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.skill-group-title {
+  margin: 1rem 0 0.35rem;
+  text-align: left;
+}
+
+.skill-list {
+  margin-bottom: 0.75rem;
+  padding-left: 1.2em;
+}
+
+.print-only {
+  display: none;
+}
+
 .profile-photo-button {
   position: relative;
   display: block;
@@ -438,63 +486,145 @@ p {
   padding-top: 20px;
 }
 
-@media print and (max-width: 912px) {
+
+@media screen and (max-width: 640px) {
+  .action-buttons {
+    gap: 0.4rem;
+    margin-top: 0.75rem;
+  }
+
+  .action-button {
+    font-size: 0.82rem;
+    padding: 0.45rem 0.65rem;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .action-button {
+    font-size: 0.78rem;
+    padding: 0.42rem 0.55rem;
+  }
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
   body {
-    background-color: none;
-    margin-left: 0;
-    margin-right: 0;
-    box-shadow: none;
-  }
-
-  .profile-photo-button {
-    margin: 30px;
-    width: 180px;
-  }
-
-  #mePic {
-    height: 180px;
-    width: 180px;
-  }
-  .social-links,
-  .language-button, .language-drop {
-    display: none;
-  }
-
-  .skills {
-    flex-direction: row;
-    justify-content: left;
-    padding: 0 2em 0 4em;
-    margin-top: 0;
-  }
-  .contact,
-  .languages {
-    padding-top: 0;
-    padding-left: 2em;
-    margin-top: 0;
-  }
-
-  .languages {
-    padding-top: 0;
-    padding-left: 2em;
-    margin-top: 0;
-  }
-  
-  .educationContent li {
-    padding: 2.3em;
-  }
-
-  .footer {
-    padding-top: 40px;
-    padding-bottom: 40px;
+    background: #ffffff;
+    color: #111111;
+    font-size: 11pt;
+    margin: 0;
+    overflow: visible;
   }
 
   .grid-container {
+    grid-template-columns: 25% 25% 25% 25%;
     grid-template-areas:
       "extra header header header"
       "summary summary summary summary"
-      "skills skills skills skills"
-      "experience experience experience experience"
+      "experience experience skills skills"
       "education education education education"
       "footer footer footer footer";
+  }
+
+  .header,
+  .extra,
+  .summary,
+  .experience,
+  .skills,
+  .education,
+  .footer,
+  .contact,
+  .languages {
+    background: #ffffff;
+    color: #111111;
+  }
+
+  .header {
+    padding: 0.5em 0 0.5em 1em;
+  }
+
+  .extra {
+    align-items: center;
+    padding-top: 0.5em;
+  }
+
+  .language-drop,
+  .action-buttons,
+  .social-links,
+  .profile-sparkles,
+  .footer {
+    display: none !important;
+  }
+
+  .profile-photo-button {
+    cursor: default;
+    margin: 0 auto;
+    width: 110px;
+  }
+
+  #mePic {
+    border-radius: 100%;
+    height: auto;
+    width: 110px;
+  }
+
+  .summary,
+  .education {
+    padding: 0.75em 0;
+  }
+
+  .summary p {
+    padding: 0.35em 0;
+    text-align: left;
+  }
+
+  .experience {
+    padding: 0.5em 1.5em 0.5em 0;
+  }
+
+  .skills {
+    padding: 0.5em 0 0.5em 1em;
+  }
+
+  .contact,
+  .languages {
+    padding: 0.75em 0;
+  }
+
+  .educationContent {
+    flex-direction: row;
+    gap: 2em;
+  }
+
+  .educationContent li {
+    padding: 0.5em;
+  }
+
+  .print-only {
+    display: list-item;
+  }
+
+  a {
+    color: #111111;
+    text-decoration: none;
+  }
+
+  h3,
+  h4 {
+    break-after: avoid;
+  }
+
+  .experience > .container > ul > li,
+  .educationContent li,
+  .skill-list {
+    break-inside: avoid;
   }
 }

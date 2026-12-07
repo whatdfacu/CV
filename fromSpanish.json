@@ -1,338 +1,358 @@
 {
-    "Idioma": [
-        "Language",
-        "Linguagem"
-    ],
-    "Español": [
-        "Spanish",
-        "Espanhol"
-    ],
-    "Portugués": [
-        "Portuguese",
-        "Português"
-    ],
-    "Resumen": [
-        "Summary",
-        "Resumo"
-    ],
-    "Experiencia laboral": [
-        "Work Experience",
-        "Experiência profissional"
-    ],
-    "Técnico en logística y materiales": [
-        "Logistics and Materials Technician",
-        "Técnico de logística e materiais"
-    ],
-    "Gestión y logística de equipos y materiales de la empresa.": [
-        "Management and logistics of equipment and materials of the company.",
-        "Gestão e logística de equipamentos e materiais da empresa."
-    ],
-    "Gestión de cotizaciones para la implementación de productos y proyectos para clientes.": [
-        "Quotations management for customer product and project implementation.",
-        "Gestão de cotações para implementação de produtos e projetos para clientes."
-    ],
-    "Gerente de protectos": [
-        "Project Manager",
-        "Gerente de projetos"
-    ],
-    "Supervisé un equipo de 10 personas y logramos entregar el proyecto SIC a tiempo y dentro del presupuesto.": [
-        "Supervised a team of around 10 people and the SIC project on time and within budget.",
-        "Supervisionei uma equipe de 10 pessoas e conseguimos entregar o projeto SIC dentro do prazo e do orçamento."
-    ],
-    "Dirigí las reuniones del equipo y aseguré que todos estuvieran informados de los objetivos del proyecto.": [
-        "Led team meetings and ensured everyone was aligned on project goals.",
-        "Dirigi as reuniões da equipe e assegurei que todos estivessem informados dos objetivos do projeto."
-    ],
-    "Trabajé con los clientes para recopilar sus requisitos y asegurar que el proyecto cumpliera sus expectativas.": [
-        "Worked with clients to gather requirements and ensure the project met their expectations.",
-        "Trabalhei com os clientes para coletar seus requisitos e garantir que o projeto atendesse às suas expectativas."
-    ],
-    "Supervisor de obra": [
-        "Work Supervisor",
-        "Supervisor de trabalho"
-    ],
-    "Supervisé y monitoreé las tareas asignadas en el proyecto SIC.": [
-        "Supervised and monitored tasks assigned to the SIC project.",
-        "Supervisionei e monitorei as tarefas atribuídas no projeto SIC."
-    ],
-    "Resolví problemas y aseguré que el proyecto se completara según lo previsto.": [
-        "Resolved issues and ensured the project stayed on track.",
-        "Resolví problemas e assegurei que o projeto fosse concluído conforme o previsto."
-    ],
-    "Brindé capacitación y apoyo a los miembros del equipo.": [
-        "Provided training and support to team members.",
-        "Ofereci treinamento e suporte aos membros da equipe."
-    ],
-    "Proyectista CAD": [
-        "CAD-Designer",
-        "Projetista CAD"
-    ],
-    "Realicé encuestas de campo y preparé planos y documentos para el cableado estructurado del proyecto SIC.": [
-        "Conducted field surveys and prepared plans and documentation for the SIC project's structured cabling.",
-        "Realizei pesquisas de campo e preparei plantas e documentos para o cabeamento estruturado do projeto SIC."
-    ],
-    "Trabajé con ingenieros para diseñar soluciones que cumplieran con los requisitos del proyecto.": [
-        "Worked with engineers to design solutions that met project requirements.",
-        "Trabalhei com engenheiros para projetar soluções que atendessem aos requisitos do projeto."
-    ],
-    "Operario de montaje": [
-        "Assembly Operator",
-        "Operador de montagem"
-    ],
-    "Instalé piezas para la línea de montaje de Sprinter van.": [
-        "Installed parts for the Sprinter van assembly line.",
-        "Instalei peças para a linha de montagem Sprinter van."
-    ],
-    "Realicé encuestas para las tareas de esa línea para actualizar los procesos de montaje.": [
-        "Conducted surveys of tasks on that line to update assembly processes.",
-        "Realizei pesquisas para as tarefas dessa linha para atualizar os processos de montagem."
-    ],
-    "Habilidades": [
-        "Skills",
-        "Habilidades"
-    ],
-    "Programación en JavaScript": [
-        "JavaScript programming",
-        "Programação em JavaScript"
-    ],
-    "Dominio de CSS": [
-        "CSS proficiency",
-        "Domínio de CSS"
-    ],
-    "Experiencia en HTML": [
-        "HTML experience",
-        "Experiência em HTML"
-    ],
-    "Desarrollo en PHP": [
-        "PHP development",
-        "Desenvolvimento em PHP"
-    ],
-    "Educación": [
-        "Education",
-        "Educação"
-    ],
-    "Desarrollador Full Stack": [
-        "Full Stack Developer",
-        "Desenvolvedor Full Stack"
-    ],
-    "Desarrollador Front End": [
-        "Front End Developer",
-        "Desenvolvedor Front-End"
-    ],
-    "Programación en Python": [
-        "Python programming",
-        "Programação em Python"
-    ],
-    "Diseño 3D y simulaciones en Solid Works": [
-        "3D Design and simulations in Solid Works",
-        "Design 3D e simulações no SolidWorks."
-    ],
-    "Impresión 3D (5 años de experiencia)": [
-        "3D Printing (5 years of experience)",
-        "Impressão 3D (5 anos de experiência)."
-    ],
-    "G-Code y software de laminado (Slicer).": [
-        "G-Code and Slicer's Software",
-        "Código G e software de fatiamento (Slicer)."
-    ],
-    "Información de contacto": [
-        "Contact Information",
-        "Informação de contato"
-    ],
-    "Dirección": [
-        "Address",
-        "Endereço"
-    ],
-    "Teléfono": [
-        "Phone",
-        "Telefone"
-    ],
-    "Correo Electrónico": [
-        "E-mail",
-        "E-mail"
-    ],
-    "Idiomas": [
-        "Languages",
-        "Línguas"
-    ],
-    "Inglés": [
-        "English",
-        "Inglês"
-    ],
-    "Competencia bilingüe o nativa": [
-        "Bilingual or native proficiency",
-        "Proficiência bilíngue ou nativa"
-    ],
-    "Competencia básica": [
-        "Basic Competence",
-        "Competência básica"
-    ],
-    "Nativo": [
-        "Native",
-        "Nativo"
-    ],
-    "Ene": [
-        "Jan",
-        "Jan"
-    ],
-    "Feb": [
-        "Feb",
-        "Fev"
-    ],
-    "Mar": [
-        "Mar",
-        "Mar"
-    ],
-    "Abr": [
-        "Apr",
-        "Abr"
-    ],
-    "May": [
-        "May",
-        "Mai"
-    ],
-    "Jun": [
-        "Jun",
-        "Jun"
-    ],
-    "Jul": [
-        "Jul",
-        "Jul"
-    ],
-    "Ago": [
-        "Aug",
-        "Ago"
-    ],
-    "Sep": [
-        "Sep",
-        "Set"
-    ],
-    "Oct": [
-        "Oct",
-        "Out"
-    ],
-    "Nov": [
-        "Nov",
-        "Nov"
-    ],
-    "Dic": [
-        "Dec",
-        "Dez"
-    ],
-    "Presente": [
-        "Present Day",
-        "Presente"
-    ],
-    "Especialista en operaciones de datos y clientes": [
-        "Data & Client Operations Specialist",
-        "Especialista em operações de dados e clientes"
-    ],
-    "São Paulo, Brasil": [
-        "São Paulo, Brazil",
-        "São Paulo, Brasil"
-    ],
-    "Trabajo en la intersección de los datos, las operaciones con clientes y el producto. Mi trayectoria incluye logística y coordinación de proyectos, estudios de desarrollo web y ventas salientes para una empresa estadounidense de generación de leads de seguros. Esa combinación me ayuda a entender tanto el detalle operativo como la conversación con el cliente detrás de los números.": [
-        "I work at the intersection of data, client operations and product. My background spans logistics and project coordination, web development studies, and outbound sales for a US insurance lead-generation company. That mix helps me understand both the operational detail and the client conversation behind the numbers.",
-        "Trabalho na interseção entre dados, operações com clientes e produto. Minha trajetória inclui logística e coordenação de projetos, estudos de desenvolvimento web e vendas de saída para uma empresa norte-americana de geração de leads de seguros. Essa combinação me ajuda a entender tanto o detalhe operacional quanto a conversa com o cliente por trás dos números."
-    ],
-    "En LeadStats, un sistema operativo para agencias de seguros, acompaño a los clientes con demostraciones de producto, incorporación, informes y automatización, y éxito del cliente. También convierto necesidades de los clientes y brechas de la plataforma en tickets de producto estructurados. Fuera del trabajo, creo pequeños proyectos web y experimentos interactivos, y actualmente estoy aprendiendo Unity para desarrollar videojuegos. Trabajo en español, portugués e inglés entre Argentina y Brasil.": [
-        "At LeadStats, an agency operating system for insurance agencies, I support clients through product demos, onboarding, reporting and automation, and ongoing customer success. I also turn client needs and platform gaps into structured product tickets. Outside work, I build small web projects and interactive experiments, and I am currently learning Unity to develop video games. I work in Spanish, Portuguese and English between Argentina and Brazil.",
-        "Na LeadStats, um sistema operacional para agências de seguros, apoio os clientes com demonstrações de produto, integração, relatórios e automação, e sucesso do cliente. Também transformo necessidades dos clientes e lacunas da plataforma em tickets de produto estruturados. Fora do trabalho, crio pequenos projetos web e experimentos interativos e atualmente estou aprendendo Unity para desenvolver videogames. Trabalho em espanhol, português e inglês entre Argentina e Brasil."
-    ],
-    "Remoto": [
-        "Remote",
-        "Remoto"
-    ],
-    "Realizo demostraciones en vivo para clientes potenciales, presentando las funcionalidades de la plataforma y su valor de negocio según las necesidades de cada prospecto.": [
-        "Conduct live product demonstrations for prospective clients, presenting platform features and business value tailored to each prospect's needs.",
-        "Realizo demonstrações ao vivo para clientes potenciais, apresentando as funcionalidades da plataforma e seu valor de negócio de acordo com as necessidades de cada prospect."
-    ],
-    "Lidero llamadas de incorporación y configuración de cuentas para clientes nuevos, configurando cuentas y capacitando usuarios para que obtengan valor rápidamente.": [
-        "Lead onboarding and account-setup calls for new clients, configuring accounts and training users to reach first value.",
-        "Lidero chamadas de integração e configuração de contas para novos clientes, configurando contas e capacitando usuários para que obtenham valor rapidamente."
-    ],
-    "Creo y gestiono tablas e informes de datos; trabajo con exportaciones CSV y monitoreo la disponibilidad y consistencia de los datos.": [
-        "Build and manage data tables and reports; work with CSV exports and monitor data availability and consistency.",
-        "Crio e gerencio tabelas e relatórios de dados; trabalho com exportações CSV e monitoro a disponibilidade e a consistência dos dados."
-    ],
-    "Gestiono informes programados e identifico oportunidades para mejorar los flujos de informes mediante automatización.": [
-        "Manage scheduled reports and identify opportunities to improve reporting workflows through automation.",
-        "Gerencio relatórios programados e identifico oportunidades para melhorar os fluxos de relatórios por meio de automação."
-    ],
-    "Acompaño a los clientes explicando funcionalidades de la plataforma, información de los datos y métricas de rendimiento para que maximicen el valor obtenido.": [
-        "Support customer success by explaining platform functionality, data insights and performance metrics so clients can maximize value.",
-        "Apoio os clientes explicando funcionalidades da plataforma, informações dos dados e métricas de desempenho para que maximizem o valor obtido."
-    ],
-    "Identifico mejoras de producto, documento solicitudes de funcionalidades y creo tickets de desarrollo estructurados para el equipo de ingeniería.": [
-        "Identify product improvements, document feature requests and create structured development tickets for the engineering team.",
-        "Identifico melhorias de produto, documento solicitações de funcionalidades e crio tickets de desenvolvimento estruturados para a equipe de engenharia."
-    ],
-    "Analizo el rendimiento de la generación de leads de seguros con métricas como prima emitida, CPL y CPS por campaña y proveedor.": [
-        "Analyze insurance lead-generation performance using metrics such as Written Premium, CPL and CPS across campaigns and vendors.",
-        "Analiso o desempenho da geração de leads de seguros com métricas como prêmio emitido, CPL e CPS por campanha e fornecedor."
-    ],
-    "Especialista en llamadas salientes": [
-        "Outbound Calling Specialist",
-        "Especialista em chamadas de saída"
-    ],
-    "Pensilvania, EE. UU.": [
-        "Pennsylvania, USA",
-        "Pensilvânia, EUA"
-    ],
-    "Llamadas y presentación de preventa para seguros de automóvil y de hogar.": [
-        "Dialing and pre-sales speech for auto insurance and home insurance.",
-        "Chamadas e apresentação de pré-venda para seguros de automóvel e residencial."
-    ],
-    "Realicé llamadas salientes de alto volumen con el marcador Ricochet.": [
-        "Made high-volume outbound calls using the Ricochet dialer.",
-        "Realizei chamadas de saída de alto volume com o discador Ricochet."
-    ],
-    "Califiqué prospectos y transferí leads interesados al equipo de ventas.": [
-        "Qualified prospects and transferred interested leads to the sales team.",
-        "Qualifiquei prospects e transferi leads interessados para a equipe de vendas."
-    ],
-    "Trabajé con objetivos horarios de actividad de llamadas y actualicé el estado de los leads después de cada interacción.": [
-        "Worked against hourly call-activity targets and updated lead statuses after each interaction.",
-        "Trabalhei com metas horárias de atividade de chamadas e atualizei o status dos leads após cada interação."
-    ],
-    "Manejé objeciones y mantuve un trato profesional y centrado en el cliente durante las llamadas.": [
-        "Handled objections and maintained a professional, customer-focused approach during calls.",
-        "Lidei com objeções e mantive um atendimento profissional e centrado no cliente durante as chamadas."
-    ],
-    "Análisis de datos": [
-        "Data Analysis",
-        "Análise de dados"
-    ],
-    "Éxito del cliente": [
-        "Customer Success",
-        "Sucesso do cliente"
-    ],
-    "Incorporación de clientes": [
-        "Client Onboarding",
-        "Integração de clientes"
-    ],
-    "Demostraciones de producto": [
-        "Product Demonstrations",
-        "Demonstrações de produto"
-    ],
-    "Operaciones de negocio": [
-        "Business Operations",
-        "Operações de negócio"
-    ],
-    "Mejora de procesos": [
-        "Process Improvement",
-        "Melhoria de processos"
-    ],
-    "Relevamiento de requerimientos": [
-        "Requirements Gathering",
-        "Levantamento de requisitos"
-    ],
-    "Inteligencia de negocio": [
-        "Business Intelligence",
-        "Inteligência de negócio"
-    ],
-    "Gestión de datos CSV": [
-        "CSV Data Management",
-        "Gestão de dados CSV"
-    ]
+  "Idioma": [
+    "Language",
+    "Linguagem"
+  ],
+  "Español": [
+    "Spanish",
+    "Espanhol"
+  ],
+  "Portugués": [
+    "Portuguese",
+    "Português"
+  ],
+  "Resumen": [
+    "Summary",
+    "Resumo"
+  ],
+  "Experiencia laboral": [
+    "Work Experience",
+    "Experiência profissional"
+  ],
+  "Técnico en logística y materiales": [
+    "Logistics and Materials Technician",
+    "Técnico de logística e materiais"
+  ],
+  "Gestión y logística de equipos y materiales de la empresa.": [
+    "Management and logistics of equipment and materials of the company.",
+    "Gestão e logística de equipamentos e materiais da empresa."
+  ],
+  "Gestión de cotizaciones para la implementación de productos y proyectos para clientes.": [
+    "Quotations management for customer product and project implementation.",
+    "Gestão de cotações para implementação de produtos e projetos para clientes."
+  ],
+  "Gerente de protectos": [
+    "Project Manager",
+    "Gerente de projetos"
+  ],
+  "Supervisé un equipo de 10 personas y logramos entregar el proyecto SIC a tiempo y dentro del presupuesto.": [
+    "Supervised a team of around 10 people and the SIC project on time and within budget.",
+    "Supervisionei uma equipe de 10 pessoas e conseguimos entregar o projeto SIC dentro do prazo e do orçamento."
+  ],
+  "Dirigí las reuniones del equipo y aseguré que todos estuvieran informados de los objetivos del proyecto.": [
+    "Led team meetings and ensured everyone was aligned on project goals.",
+    "Dirigi as reuniões da equipe e assegurei que todos estivessem informados dos objetivos do projeto."
+  ],
+  "Trabajé con los clientes para recopilar sus requisitos y asegurar que el proyecto cumpliera sus expectativas.": [
+    "Worked with clients to gather requirements and ensure the project met their expectations.",
+    "Trabalhei com os clientes para coletar seus requisitos e garantir que o projeto atendesse às suas expectativas."
+  ],
+  "Supervisor de obra": [
+    "Work Supervisor",
+    "Supervisor de trabalho"
+  ],
+  "Supervisé y monitoreé las tareas asignadas en el proyecto SIC.": [
+    "Supervised and monitored tasks assigned to the SIC project.",
+    "Supervisionei e monitorei as tarefas atribuídas no projeto SIC."
+  ],
+  "Resolví problemas y aseguré que el proyecto se completara según lo previsto.": [
+    "Resolved issues and ensured the project stayed on track.",
+    "Resolví problemas e assegurei que o projeto fosse concluído conforme o previsto."
+  ],
+  "Brindé capacitación y apoyo a los miembros del equipo.": [
+    "Provided training and support to team members.",
+    "Ofereci treinamento e suporte aos membros da equipe."
+  ],
+  "Proyectista CAD": [
+    "CAD-Designer",
+    "Projetista CAD"
+  ],
+  "Realicé encuestas de campo y preparé planos y documentos para el cableado estructurado del proyecto SIC.": [
+    "Conducted field surveys and prepared plans and documentation for the SIC project's structured cabling.",
+    "Realizei pesquisas de campo e preparei plantas e documentos para o cabeamento estruturado do projeto SIC."
+  ],
+  "Trabajé con ingenieros para diseñar soluciones que cumplieran con los requisitos del proyecto.": [
+    "Worked with engineers to design solutions that met project requirements.",
+    "Trabalhei com engenheiros para projetar soluções que atendessem aos requisitos do projeto."
+  ],
+  "Operario de montaje": [
+    "Assembly Operator",
+    "Operador de montagem"
+  ],
+  "Instalé piezas para la línea de montaje de Sprinter van.": [
+    "Installed parts for the Sprinter van assembly line.",
+    "Instalei peças para a linha de montagem Sprinter van."
+  ],
+  "Realicé encuestas para las tareas de esa línea para actualizar los procesos de montaje.": [
+    "Conducted surveys of tasks on that line to update assembly processes.",
+    "Realizei pesquisas para as tarefas dessa linha para atualizar os processos de montagem."
+  ],
+  "Habilidades": [
+    "Skills",
+    "Habilidades"
+  ],
+  "Programación en JavaScript": [
+    "JavaScript programming",
+    "Programação em JavaScript"
+  ],
+  "Dominio de CSS": [
+    "CSS proficiency",
+    "Domínio de CSS"
+  ],
+  "Experiencia en HTML": [
+    "HTML experience",
+    "Experiência em HTML"
+  ],
+  "Desarrollo en PHP": [
+    "PHP development",
+    "Desenvolvimento em PHP"
+  ],
+  "Educación": [
+    "Education",
+    "Educação"
+  ],
+  "Desarrollador Full Stack": [
+    "Full Stack Developer",
+    "Desenvolvedor Full Stack"
+  ],
+  "Desarrollador Front End": [
+    "Front End Developer",
+    "Desenvolvedor Front-End"
+  ],
+  "Programación en Python": [
+    "Python programming",
+    "Programação em Python"
+  ],
+  "Diseño 3D y simulaciones en Solid Works": [
+    "3D Design and simulations in Solid Works",
+    "Design 3D e simulações no SolidWorks."
+  ],
+  "Impresión 3D (5 años de experiencia)": [
+    "3D Printing (5 years of experience)",
+    "Impressão 3D (5 anos de experiência)."
+  ],
+  "G-Code y software de laminado (Slicer).": [
+    "G-Code and Slicer's Software",
+    "Código G e software de fatiamento (Slicer)."
+  ],
+  "Información de contacto": [
+    "Contact Information",
+    "Informação de contato"
+  ],
+  "Dirección": [
+    "Address",
+    "Endereço"
+  ],
+  "Teléfono": [
+    "Phone",
+    "Telefone"
+  ],
+  "Correo Electrónico": [
+    "E-mail",
+    "E-mail"
+  ],
+  "Idiomas": [
+    "Languages",
+    "Línguas"
+  ],
+  "Inglés": [
+    "English",
+    "Inglês"
+  ],
+  "Competencia bilingüe o nativa": [
+    "Bilingual or native proficiency",
+    "Proficiência bilíngue ou nativa"
+  ],
+  "Competencia básica": [
+    "Basic Competence",
+    "Competência básica"
+  ],
+  "Nativo": [
+    "Native",
+    "Nativo"
+  ],
+  "Ene": [
+    "Jan",
+    "Jan"
+  ],
+  "Feb": [
+    "Feb",
+    "Fev"
+  ],
+  "Mar": [
+    "Mar",
+    "Mar"
+  ],
+  "Abr": [
+    "Apr",
+    "Abr"
+  ],
+  "May": [
+    "May",
+    "Mai"
+  ],
+  "Jun": [
+    "Jun",
+    "Jun"
+  ],
+  "Jul": [
+    "Jul",
+    "Jul"
+  ],
+  "Ago": [
+    "Aug",
+    "Ago"
+  ],
+  "Sep": [
+    "Sep",
+    "Set"
+  ],
+  "Oct": [
+    "Oct",
+    "Out"
+  ],
+  "Nov": [
+    "Nov",
+    "Nov"
+  ],
+  "Dic": [
+    "Dec",
+    "Dez"
+  ],
+  "Presente": [
+    "Present Day",
+    "Presente"
+  ],
+  "Especialista en operaciones de datos y clientes": [
+    "Data & Client Operations Specialist",
+    "Especialista em operações de dados e clientes"
+  ],
+  "São Paulo, Brasil": [
+    "São Paulo, Brazil",
+    "São Paulo, Brasil"
+  ],
+  "Trabajo en la intersección de los datos, las operaciones con clientes y el producto. Mi trayectoria incluye logística y coordinación de proyectos, estudios de desarrollo web y ventas salientes para una empresa estadounidense de generación de leads de seguros. Esa combinación me ayuda a entender tanto el detalle operativo como la conversación con el cliente detrás de los números.": [
+    "I work at the intersection of data, client operations and product. My background spans logistics and project coordination, web development studies, and outbound sales for a US insurance lead-generation company. That mix helps me understand both the operational detail and the client conversation behind the numbers.",
+    "Trabalho na interseção entre dados, operações com clientes e produto. Minha trajetória inclui logística e coordenação de projetos, estudos de desenvolvimento web e vendas de saída para uma empresa norte-americana de geração de leads de seguros. Essa combinação me ajuda a entender tanto o detalhe operacional quanto a conversa com o cliente por trás dos números."
+  ],
+  "En LeadStats, un sistema operativo para agencias de seguros, acompaño a los clientes con demostraciones de producto, incorporación, informes y automatización, y éxito del cliente. También convierto necesidades de los clientes y brechas de la plataforma en tickets de producto estructurados. Fuera del trabajo, creo pequeños proyectos web y experimentos interactivos, y actualmente estoy aprendiendo Unity para desarrollar videojuegos. Trabajo en español, portugués e inglés entre Argentina y Brasil.": [
+    "At LeadStats, an agency operating system for insurance agencies, I support clients through product demos, onboarding, reporting and automation, and ongoing customer success. I also turn client needs and platform gaps into structured product tickets. Outside work, I build small web projects and interactive experiments, and I am currently learning Unity to develop video games. I work in Spanish, Portuguese and English between Argentina and Brazil.",
+    "Na LeadStats, um sistema operacional para agências de seguros, apoio os clientes com demonstrações de produto, integração, relatórios e automação, e sucesso do cliente. Também transformo necessidades dos clientes e lacunas da plataforma em tickets de produto estruturados. Fora do trabalho, crio pequenos projetos web e experimentos interativos e atualmente estou aprendendo Unity para desenvolver videogames. Trabalho em espanhol, português e inglês entre Argentina e Brasil."
+  ],
+  "Remoto": [
+    "Remote",
+    "Remoto"
+  ],
+  "Realizo demostraciones en vivo para clientes potenciales, presentando las funcionalidades de la plataforma y su valor de negocio según las necesidades de cada prospecto.": [
+    "Conduct live product demonstrations for prospective clients, presenting platform features and business value tailored to each prospect's needs.",
+    "Realizo demonstrações ao vivo para clientes potenciais, apresentando as funcionalidades da plataforma e seu valor de negócio de acordo com as necessidades de cada prospect."
+  ],
+  "Lidero llamadas de incorporación y configuración de cuentas para clientes nuevos, configurando cuentas y capacitando usuarios para que obtengan valor rápidamente.": [
+    "Lead onboarding and account-setup calls for new clients, configuring accounts and training users to reach first value.",
+    "Lidero chamadas de integração e configuração de contas para novos clientes, configurando contas e capacitando usuários para que obtenham valor rapidamente."
+  ],
+  "Creo y gestiono tablas e informes de datos; trabajo con exportaciones CSV y monitoreo la disponibilidad y consistencia de los datos.": [
+    "Build and manage data tables and reports; work with CSV exports and monitor data availability and consistency.",
+    "Crio e gerencio tabelas e relatórios de dados; trabalho com exportações CSV e monitoro a disponibilidade e a consistência dos dados."
+  ],
+  "Gestiono informes programados e identifico oportunidades para mejorar los flujos de informes mediante automatización.": [
+    "Manage scheduled reports and identify opportunities to improve reporting workflows through automation.",
+    "Gerencio relatórios programados e identifico oportunidades para melhorar os fluxos de relatórios por meio de automação."
+  ],
+  "Acompaño a los clientes explicando funcionalidades de la plataforma, información de los datos y métricas de rendimiento para que maximicen el valor obtenido.": [
+    "Support customer success by explaining platform functionality, data insights and performance metrics so clients can maximize value.",
+    "Apoio os clientes explicando funcionalidades da plataforma, informações dos dados e métricas de desempenho para que maximizem o valor obtido."
+  ],
+  "Identifico mejoras de producto, documento solicitudes de funcionalidades y creo tickets de desarrollo estructurados para el equipo de ingeniería.": [
+    "Identify product improvements, document feature requests and create structured development tickets for the engineering team.",
+    "Identifico melhorias de produto, documento solicitações de funcionalidades e crio tickets de desenvolvimento estruturados para a equipe de engenharia."
+  ],
+  "Analizo el rendimiento de la generación de leads de seguros con métricas como prima emitida, CPL y CPS por campaña y proveedor.": [
+    "Analyze insurance lead-generation performance using metrics such as Written Premium, CPL and CPS across campaigns and vendors.",
+    "Analiso o desempenho da geração de leads de seguros com métricas como prêmio emitido, CPL e CPS por campanha e fornecedor."
+  ],
+  "Especialista en llamadas salientes": [
+    "Outbound Calling Specialist",
+    "Especialista em chamadas de saída"
+  ],
+  "Pensilvania, EE. UU.": [
+    "Pennsylvania, USA",
+    "Pensilvânia, EUA"
+  ],
+  "Llamadas y presentación de preventa para seguros de automóvil y de hogar.": [
+    "Dialing and pre-sales speech for auto insurance and home insurance.",
+    "Chamadas e apresentação de pré-venda para seguros de automóvel e residencial."
+  ],
+  "Realicé llamadas salientes de alto volumen con el marcador Ricochet.": [
+    "Made high-volume outbound calls using the Ricochet dialer.",
+    "Realizei chamadas de saída de alto volume com o discador Ricochet."
+  ],
+  "Califiqué prospectos y transferí leads interesados al equipo de ventas.": [
+    "Qualified prospects and transferred interested leads to the sales team.",
+    "Qualifiquei prospects e transferi leads interessados para a equipe de vendas."
+  ],
+  "Trabajé con objetivos horarios de actividad de llamadas y actualicé el estado de los leads después de cada interacción.": [
+    "Worked against hourly call-activity targets and updated lead statuses after each interaction.",
+    "Trabalhei com metas horárias de atividade de chamadas e atualizei o status dos leads após cada interação."
+  ],
+  "Manejé objeciones y mantuve un trato profesional y centrado en el cliente durante las llamadas.": [
+    "Handled objections and maintained a professional, customer-focused approach during calls.",
+    "Lidei com objeções e mantive um atendimento profissional e centrado no cliente durante as chamadas."
+  ],
+  "Análisis de datos": [
+    "Data Analysis",
+    "Análise de dados"
+  ],
+  "Éxito del cliente": [
+    "Customer Success",
+    "Sucesso do cliente"
+  ],
+  "Incorporación de clientes": [
+    "Client Onboarding",
+    "Integração de clientes"
+  ],
+  "Demostraciones de producto": [
+    "Product Demonstrations",
+    "Demonstrações de produto"
+  ],
+  "Operaciones de negocio": [
+    "Business Operations",
+    "Operações de negócio"
+  ],
+  "Mejora de procesos": [
+    "Process Improvement",
+    "Melhoria de processos"
+  ],
+  "Relevamiento de requerimientos": [
+    "Requirements Gathering",
+    "Levantamento de requisitos"
+  ],
+  "Inteligencia de negocio": [
+    "Business Intelligence",
+    "Inteligência de negócio"
+  ],
+  "Gestión de datos CSV": [
+    "CSV Data Management",
+    "Gestão de dados CSV"
+  ],
+  "Imprimir / guardar PDF": [
+    "Print / Save PDF",
+    "Imprimir / salvar PDF"
+  ],
+  "Contacto": [
+    "Contact",
+    "Contato"
+  ],
+  "Datos, clientes y producto": [
+    "Data, Clients & Product",
+    "Dados, clientes e produto"
+  ],
+  "Desarrollo web": [
+    "Web Development",
+    "Desenvolvimento web"
+  ],
+  "CAD y 3D": [
+    "CAD & 3D",
+    "CAD e 3D"
+  ]
 }

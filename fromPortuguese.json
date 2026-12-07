@@ -334,5 +334,25 @@
   "Gestão de dados CSV": [
     "CSV Data Management",
     "Gestión de datos CSV"
+  ],
+  "Imprimir / salvar PDF": [
+    "Print / Save PDF",
+    "Imprimir / guardar PDF"
+  ],
+  "Contato": [
+    "Contact",
+    "Contacto"
+  ],
+  "Dados, clientes e produto": [
+    "Data, Clients & Product",
+    "Datos, clientes y producto"
+  ],
+  "Desenvolvimento web": [
+    "Web Development",
+    "Desarrollo web"
+  ],
+  "CAD e 3D": [
+    "CAD & 3D",
+    "CAD y 3D"
   ]
 }
