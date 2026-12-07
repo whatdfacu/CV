@@ -58,3 +58,74 @@ englishButton.onclick = function () {
   main(0, languageKeys.spanish);
   main(0, languageKeys.portuguese);
 };
+
+// Playful profile-photo press effect: the shadow disappears while pressed,
+// and a short burst of sparkles appears on each tap/click/keyboard activation.
+(function () {
+  const photoButton = document.getElementById("profilePhotoButton");
+  if (!photoButton) return;
+
+  const sparkleLayer = photoButton.querySelector(".profile-sparkles");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const sparkleColors = ["#ffd54d", "#ffffff", "#7dd3fc", "#f9a8d4"];
+
+  function spawnSparkles() {
+    if (!sparkleLayer) return;
+
+    const count = reduceMotion.matches ? 4 : 14;
+    for (let i = 0; i < count; i += 1) {
+      const sparkle = document.createElement("span");
+      const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.45;
+      const distance = 42 + Math.random() * 46;
+
+      sparkle.className = "profile-sparkle";
+      sparkle.style.setProperty("--sparkle-x", `${Math.cos(angle) * distance}px`);
+      sparkle.style.setProperty("--sparkle-y", `${Math.sin(angle) * distance - 12}px`);
+      sparkle.style.setProperty("--sparkle-size", `${9 + Math.random() * 11}px`);
+      sparkle.style.setProperty("--sparkle-delay", `${Math.random() * 90}ms`);
+      sparkle.style.setProperty(
+        "--sparkle-rotation",
+        `${90 + Math.random() * 180}deg`
+      );
+      sparkle.style.setProperty(
+        "--sparkle-color",
+        sparkleColors[i % sparkleColors.length]
+      );
+
+      sparkle.addEventListener("animationend", () => sparkle.remove(), {
+        once: true,
+      });
+      sparkleLayer.appendChild(sparkle);
+
+      // Safety cleanup in case animationend is interrupted.
+      window.setTimeout(() => sparkle.remove(), 1200);
+    }
+  }
+
+  function press() {
+    photoButton.classList.add("is-pressed");
+  }
+
+  function release() {
+    photoButton.classList.remove("is-pressed");
+  }
+
+  photoButton.addEventListener("pointerdown", (event) => {
+    if (event.button !== undefined && event.button !== 0) return;
+    press();
+    spawnSparkles();
+  });
+  photoButton.addEventListener("pointerup", release);
+  photoButton.addEventListener("pointercancel", release);
+  photoButton.addEventListener("pointerleave", release);
+  photoButton.addEventListener("blur", release);
+
+  // Keyboard activation fires click with detail === 0 and no pointerdown.
+  photoButton.addEventListener("click", (event) => {
+    if (event.detail === 0) {
+      press();
+      spawnSparkles();
+      window.setTimeout(release, 160);
+    }
+  });
+})();

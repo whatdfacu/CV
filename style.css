@@ -11,6 +11,7 @@ body {
   margin-left: 10%;
   margin-right: 10%;
   box-shadow: 0 10px 10px black;
+  overflow-x: clip;
 }
 
 h1 {
@@ -45,14 +46,98 @@ p {
   background-color: #333c87;
   color: #ffffff;
   padding: 2em;
+  min-width: 0;
+}
+
+.header .container {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.profile-photo-button {
+  position: relative;
+  display: block;
+  width: 70%;
+  margin: 0.5em 0 0 20%;
+  padding: 0;
+  border: 0;
+  border-radius: 100%;
+  background: transparent;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.profile-photo-button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
 }
 
 #mePic {
+  display: block;
   box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.367);
   border-radius: 100%;
-  margin: 0.5em 0 0 20%;
-  height: 70%;
-  width: 70%;
+  height: auto;
+  width: 100%;
+  transition: box-shadow 120ms ease, transform 120ms ease;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.profile-photo-button.is-pressed #mePic,
+.profile-photo-button:active #mePic {
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  transform: translateY(5px) scale(0.98);
+}
+
+.profile-sparkles {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.profile-sparkle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--sparkle-size, 14px);
+  height: var(--sparkle-size, 14px);
+  background: var(--sparkle-color, #ffd54d);
+  clip-path: polygon(50% 0%, 62% 35%, 100% 50%, 62% 65%, 50% 100%, 38% 65%, 0% 50%, 38% 35%);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.25) rotate(0deg);
+  animation: profile-sparkle-pop 780ms ease-out forwards;
+  animation-delay: var(--sparkle-delay, 0ms);
+  filter: drop-shadow(0 0 4px rgba(255, 213, 77, 0.9));
+}
+
+@keyframes profile-sparkle-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.25) rotate(0deg);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform:
+      translate(calc(-50% + var(--sparkle-x, 0px)), calc(-50% + var(--sparkle-y, -42px)))
+      scale(1)
+      rotate(var(--sparkle-rotation, 120deg));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #mePic {
+    transition: none;
+  }
+
+  .profile-sparkle {
+    animation-duration: 1ms;
+  }
 }
 
 .social-links {
@@ -80,6 +165,8 @@ p {
   flex-direction: column;
   grid-area: extra;
   background-color: #333c87;
+  min-width: 0;
+  overflow: visible;
 }
 
 .summary {
@@ -264,37 +351,86 @@ p {
   }
 }
 
-@media screen and (max-width: 572px) {
-  #mePic {
-    margin-top: 5vw;
-    margin-left: 15px;
-    padding-left: 0px;
-    height: auto;
-    width: 110%;
+@media screen and (max-width: 640px) {
+  .grid-container {
+    grid-template-columns: 34% 22% 22% 22%;
   }
+
+  .header {
+    padding: 1.25em 1em;
+  }
+
+  .header h1 {
+    font-size: 1.55em;
+    line-height: 1.2;
+  }
+
+  .header h2 {
+    font-size: 1.05em;
+    line-height: 1.3;
+  }
+
+  .header h3 {
+    font-size: 1em;
+  }
+
+  .profile-photo-button {
+    width: min(88%, 128px);
+    margin: 0.75em auto 0;
+  }
+
   .social-links {
-    padding-top: 1em;
+    justify-content: center;
+    padding-top: 0.75em;
+  }
+
+  .language-button {
+    padding: 9px 10px;
+    font-size: 14px;
   }
 }
-@media screen and (max-width: 452px) {
-  #mePic {
 
-    height: auto;
-    width: 140%;
-    margin-top: 40%;
-
+@media screen and (max-width: 420px) {
+  .grid-container {
+    grid-template-columns: 36% 21.333% 21.333% 21.334%;
   }
-  .social-links {
-    padding-top: 2em;
+
+  .header {
+    padding: 1em 0.8em;
+  }
+
+  .header h1 {
+    font-size: 1.35em;
+  }
+
+  .header h2 {
+    font-size: 0.95em;
+  }
+
+  .profile-photo-button {
+    width: min(90%, 112px);
+  }
+
+  .social-links li {
+    padding: 7px;
   }
 }
-@media screen and (max-width: 411px) {
-  #mePic {
-    display: none;
+
+@media screen and (max-width: 360px) {
+  .grid-container {
+    grid-template-columns: 38% 20.666% 20.666% 20.668%;
   }
-  .social-links {
-    flex-direction: column;
-    padding-top: 11em;
+
+  .header h1 {
+    font-size: 1.22em;
+  }
+
+  .header h2 {
+    font-size: 0.88em;
+  }
+
+  .profile-photo-button {
+    width: min(92%, 104px);
   }
 }
 
@@ -310,9 +446,12 @@ p {
     box-shadow: none;
   }
 
-  #mePic {
+  .profile-photo-button {
     margin: 30px;
-    padding-left: 0px;
+    width: 180px;
+  }
+
+  #mePic {
     height: 180px;
     width: 180px;
   }
